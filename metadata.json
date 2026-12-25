@@ -1,0 +1,6 @@
+{
+  "name": "Super Dodo",
+  "description": "Classic Mario-style 2D arcade platformer crafted for the Dodo Games collection with 3 worlds, power-ups, chiptune audio, and tight platforming physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
