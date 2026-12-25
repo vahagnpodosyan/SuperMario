@@ -15,21 +15,21 @@ import {
   WORLD_HEIGHT,
 } from './types';
 
-// Physics constants tuned for crisp classic Mario feel
-export const GRAVITY = 1950;
-export const MAX_FALL_SPEED = 860;
+// Physics constants tuned for crisp classic Mario feel (easily clears 4-tile platforms)
+export const GRAVITY = 1780;
+export const MAX_FALL_SPEED = 880;
 export const WALK_ACCEL = 1850;
-export const AIR_ACCEL = 1280;
+export const AIR_ACCEL = 1320;
 export const GROUND_FRICTION = 2100;
 export const SKID_DECEL = 3200;
-export const WALK_MAX_SPEED = 270;
-export const SPRINT_MAX_SPEED = 400;
-export const JUMP_VY = -730;
-export const SPRINT_JUMP_VY = -775;
-export const SPRING_VY = -960;
-export const STOMP_BOUNCE_VY = -460;
-export const STOMP_HIGH_BOUNCE_VY = -680;
-export const JUMP_CUT_FACTOR = 0.48;
+export const WALK_MAX_SPEED = 275;
+export const SPRINT_MAX_SPEED = 410;
+export const JUMP_VY = -830;
+export const SPRINT_JUMP_VY = -880;
+export const SPRING_VY = -1080;
+export const STOMP_BOUNCE_VY = -490;
+export const STOMP_HIGH_BOUNCE_VY = -760;
+export const JUMP_CUT_FACTOR = 0.5;
 export const COYOTE_TIME = 0.11;
 export const JUMP_BUFFER_TIME = 0.12;
 

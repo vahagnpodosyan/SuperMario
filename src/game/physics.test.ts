@@ -59,10 +59,11 @@ test('variable jump height cuts apex when jump button released early', () => {
   runFrames(fullJumpState, 5, IDLE_INPUT);
   runFrames(shortJumpState, 5, IDLE_INPUT);
 
-  let minYFull = fullJumpState.player.y;
-  let minYShort = shortJumpState.player.y;
+  const startY = fullJumpState.player.y;
+  let minYFull = startY;
+  let minYShort = startY;
 
-  for (let i = 0; i < 45; i++) {
+  for (let i = 0; i < 50; i++) {
     stepSimulation(
       fullJumpState,
       { ...IDLE_INPUT, jumpHeld: true, jumpJustPressed: i === 0 },
@@ -78,6 +79,12 @@ test('variable jump height cuts apex when jump button released early', () => {
     minYFull = Math.min(minYFull, fullJumpState.player.y);
     minYShort = Math.min(minYShort, shortJumpState.player.y);
   }
+
+  const fullClimbPx = startY - minYFull;
+  assert.ok(
+    fullClimbPx >= 175,
+    `Expected full standing jump climb (${fullClimbPx}px) to clear 4-tile platforms (>= 175px)`
+  );
 
   // Lower Y means higher jump apex in screen coordinates
   assert.ok(
